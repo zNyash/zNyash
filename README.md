@@ -16,7 +16,8 @@ I'm 22, from Brazil, and I like to play osu! (currently [top 8 in Brazil](https:
 
 **For devs**
 
-- [rosu-db](https://github.com/zNyash/rosu-db): reads osu! database files, in Rust.
+- [rosu-db](https://github.com/zNyash/rosu-db): reads osu! database files, in Rust. (will remake it later on)
+- [nyosu-memory](https://github.com/zNyash/nyosu-memory): my own osu! memory reader, in Rust. Reads the screen, the picked beatmap and the offsets from osu! stable. I'm making it from scratch to learn how memory readers actually work (still in progress).
 - [tosu-api](https://github.com/zNyash/tosu-api): a typed wrapper for tosu's WebSocket and HTTP APIs, in TypeScript.
 
 I'm on CachyOS with Hyprland, and my [dotfiles](https://github.com/zNyash/dotfiles) are public too.
